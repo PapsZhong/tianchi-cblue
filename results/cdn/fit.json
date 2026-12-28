@@ -1,0 +1,8 @@
+{
+  "seed": 2211,
+  "epochs": 3,
+  "train_rows": 6000,
+  "train_sha256": "636b82fbfb78ca23287494ddbf15940263b6a5a2009f05d9a603f68163316f5a",
+  "pretrained_source": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "adapter_sha256": "9efdba22d789b478f44ad2728e5fb14942b85533e0b99d8949bddd83cb67b304"
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cblue-internship-project"
+version = "0.1.0"
+description = "Reproducible CBLUE medical NLP training, dialogue understanding and Tianchi evaluation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "scikit-learn>=1.4,<2", "joblib>=1.3,<2"]
+
+[project.optional-dependencies]
+neural = ["torch>=2.6,<3", "transformers>=4.44,<5", "safetensors>=0.4"]
+api = ["fastapi>=0.110,<1", "uvicorn>=0.27,<1"]
+dev = ["pytest>=8,<9", "httpx>=0.27,<1"]
+plots = ["matplotlib>=3.8,<4"]
+expansion = ["rouge==1.0.1"]
+remaining = ["nltk==3.9.2", "jieba==0.42.1"]
+generation = ["sentencepiece==0.2.2"]
+instruction = ["peft==0.17.1", "accelerate==1.10.1", "transformers>=4.51,<5"]
+
+[project.scripts]
+cblue-project = "cblue_project.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

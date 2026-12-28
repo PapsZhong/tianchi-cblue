@@ -1,0 +1,18 @@
+{
+  "leaderboard": "https://tianchi.aliyun.com/dataset/95414/hasRank",
+  "ranking_api": "https://tianchi.aliyun.com/datalab/evaluate/getRankList?datalabId=95414&page=1&rankCol=score&datalabConfigId=27",
+  "model": "Haopeng-v22-CDN",
+  "organization": "Haopeng",
+  "score_id": 50161,
+  "score": 66.987553874553,
+  "observations": [
+    {
+      "at_utc": "2026-11-25T07:02:13.673695+00:00",
+      "rank": 1
+    },
+    {
+      "at_utc": "2026-12-28T08:31:01+00:00",
+      "rank": 2
+    }
+  ]
+}

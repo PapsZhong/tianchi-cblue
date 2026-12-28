@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-25T06:07:24.409660+00:00",
+  "baseline_job": 50385,
+  "baseline_total": 66.8224305599675,
+  "task": "CHIP-CDN",
+  "purpose": "Improve precision while preserving the recall gained in v21.",
+  "fit": "BGE-reranker-v2-m3 LoRA, fixed three epochs trained on official training pairs with multi-positive targets, dense/lexical hard negatives and in-batch terms.",
+  "select": "Old v21 text-grouped 1000/1000. Choose mixture on select only, apply one selected mixture on check.",
+  "gate": {
+    "both_f1_gains_positive": true,
+    "minimum_full_gain_points": 0.7,
+    "full_precision_non_decrease": true,
+    "positive_95pct_lower_paired_check": true,
+    "positive_check_unseen_in_train": true
+  },
+  "no_test_labels": true
+}
