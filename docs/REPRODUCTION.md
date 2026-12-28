@@ -16,6 +16,12 @@ python -m pytest -q
 
 仓库根目录的 `requirements-*.lock.txt` 记录历史实验环境，其中 CUDA 12.4 对应的 PyTorch 包需要匹配的安装源。训练脚本有显式的 CUDA 调用。
 
+### 可选的 CMeIE-V2 格式检查
+
+没有官方检查器时，测试套件会跳过一项文件名校验。要运行它，请从[天池数据页](https://tianchi.aliyun.com/dataset/95414)取得 `format_checker_20230510.zip`，将其中的 `format_checker.py` 和 `format_checker_CMeIE.py` 放在 `data/alltasks_20261030/official_checkers/` 下。
+
+天池版本要求提交文件名为 `CMeIE-V2_test.jsonl`。[CBLUE GitHub 上的旧版脚本](https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/format_checker/format_checker_CMeIE.py)要求 `CMeIE_test.jsonl`，会导致这项测试失败。原实验记录中天池版 `format_checker_CMeIE.py` 的 SHA-256 为 `6c028e1f063e3499122a4fe04061d80c8f72607a2d972c83efac1a0065f76fed`。
+
 ## 如何核对成绩
 
 [分项成绩](../results/scores.json)保留每轮 19 个主指标的完整精度。运行以下命令可独立复算均分，无需加载模型。
